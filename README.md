@@ -4,8 +4,8 @@ Taszica is a Flutter mobile application designed to help university students man
 
 ## Project Overview
 
-* Author: 
-* GitHub username: 
+* Author: Blessing Oga Ese
+* GitHub username: blesose
 * Track: Mobile (Flutter)
 * Status: Complete
 
