@@ -70,7 +70,8 @@ test/                            repository and widget tests
 
 1. Clone the repository:
 
-git clone https://github.com/GDG-Bootcamp-26/mobile-githubusername-taszica.git
+git clone https://github.com/GDG-Bootcamp-26/mobile-blesose-taszica.git
+cd mobile-blesose-taszica
 
 2. Install dependencies:
 
