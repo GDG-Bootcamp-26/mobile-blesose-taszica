@@ -69,18 +69,18 @@ test/                            repository and widget tests
 ## Run the app
 
 1. Clone the repository:
-
+ ```bash
 git clone https://github.com/GDG-Bootcamp-26/mobile-blesose-taszica.git
 cd mobile-blesose-taszica
-
+```
 2. Install dependencies:
-
+```bash
 flutter pub get
-
+```
 3. Start an emulator or connect a device, then run:
-
+```bash
 flutter run
-
+```
 ## Not in this version
 
 The app is built to stay small. These can be added later:
