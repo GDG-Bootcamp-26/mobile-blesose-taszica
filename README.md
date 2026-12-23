@@ -88,4 +88,4 @@ The app is built to stay small. These can be added later:
 - custom reminder time per task
 - user registration and login
 - backend, database or cloud synchronization
-Thank You
+- Thank You
